@@ -2,8 +2,12 @@
 # Never bake credentials into your code. Use environment variables or a Secrets Manager.
 provider "aws" {
   region     = "us-east-1"
+
+
   access_key = "AKIAEXAMPLE123456789" 
   secret_key = "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY"
+
+
 }
 
 # VULNERABILITY 2: Publicly Accessible S3 Bucket
